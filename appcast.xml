@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Morf</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Mon, 14 Dec 2026 18:29:51 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jangunzenhauser/morf-releases/releases/download/v1.0/Morf-1.0.dmg" length="364743246" type="application/octet-stream" sparkle:edSignature="x2UqeGp8c4CKyjLWzV9q4abS3+uqjA7DC7q2wxLUzQXnmlTmYb4kR51Ltl/vWLIMPcHLNaZmOcPfOwq3zj5MCQ=="/>
+        </item>
+    </channel>
+</rss>
